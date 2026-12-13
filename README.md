@@ -7,6 +7,10 @@
 
 **Attention:** We always welcome contributors to the project. Before adding your contribution, please carefully read our [Code of Conduct](https://github.com/Grasscutters/Grasscutter/blob/stable/CONTRIBUTING.md).
 
+> [!WARNING]
+> Grasscutter is deprecated and will not be receiving official updates.
+> We encourage users to seek out reputable forks, or use [Open Shen](https://github.com/KingRainbow44/Open-Shen).
+
 ## Current features
 
 * Logging in
